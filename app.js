@@ -215,7 +215,7 @@
   function fetchClip(id, cb) {
     if (bufs[id]) { cb(bufs[id]); return; }
     var x = new XMLHttpRequest();
-    x.open('GET', 'voz/' + id + '.m4a?v=9', true); x.responseType = 'arraybuffer';
+    x.open('GET', 'voz/' + id + '.m4a?v=10', true); x.responseType = 'arraybuffer';
     x.onload = function () {
       if (x.status && x.status >= 400) { cb(null); return; }
       try { actx.decodeAudioData(x.response, function (b) { bufs[id] = b; cb(b); }, function () { cb(null); }); } catch (e) { cb(null); }

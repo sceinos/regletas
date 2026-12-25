@@ -1,5 +1,5 @@
 /* Primero la red (para recibir mejoras); si no hay conexión, la copia guardada. */
-var C = 'regletas-3', F = ['./', 'index.html', 'app.js', 'criaturas.js', 'voz/lista.js', 'style.css', 'icon.png'];
+var C = 'regletas-4', F = ['./', 'index.html', 'app.js', 'criaturas.js', 'voz/lista.js', 'style.css', 'icon.png'];
 self.window = self; importScripts('voz/lista.js');   // las frases grabadas, para que hable sin conexión
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(C).then(function (c) { return c.addAll(F).then(function () {
